@@ -2,11 +2,10 @@
 
 Notebook collection covering exploratory data analysis, feature engineering, regression, classification and statistical testing.
 
-**Status:** Learning reference.
+## Implemented capabilities
 
-## Problem and approach
-
-Collects classical ML baselines and preprocessing techniques for comparing approaches before choosing more complex models.
+- Implemented exploratory analysis, feature engineering and feature selection workflows.
+- Included regression, KNN, class imbalance handling and statistical testing notebooks.
 
 ## Architecture / workflow
 
@@ -16,7 +15,7 @@ Data → exploration → feature preparation → model training → evaluation
 
 ## Advantages and trade-offs
 
-Collects classical ML baselines and preprocessing techniques for comparing approaches before choosing more complex models. Experiments have separate dependencies and datasets.
+Compare classical ML approaches before introducing more complex models.
 
 ## Repository structure
 
@@ -26,7 +25,6 @@ Collects classical ML baselines and preprocessing techniques for comparing appro
 
 Open individual notebooks in Jupyter and install their required packages. Run cells in order.
 
-
-## Reference illustrations
+## Illustrations
 
 ![image](https://user-images.githubusercontent.com/48015531/119933265-68927280-bfa1-11eb-9131-a6c358d46851.png)
