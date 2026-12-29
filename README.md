@@ -7,15 +7,11 @@ Machine learning implementations and experiments covering exploratory data analy
 - Implemented exploratory analysis, feature engineering and feature selection workflows.
 - Included regression, KNN, class imbalance handling and statistical testing notebooks.
 
-## Architecture / workflow
+## Workflow
 
 ```text
 Data → exploration → feature preparation → model training → evaluation
 ```
-
-## Advantages and trade-offs
-
-Compare classical ML approaches before introducing more complex models.
 
 ## Repository structure
 
