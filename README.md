@@ -1,6 +1,6 @@
 # Machine Learning
 
-Notebook collection covering exploratory data analysis, feature engineering, regression, classification and statistical testing.
+Machine learning implementations and experiments covering exploratory data analysis, feature engineering, regression, classification and statistical testing.
 
 ## Implemented capabilities
 
